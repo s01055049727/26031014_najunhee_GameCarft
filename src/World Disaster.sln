@@ -1,9 +1,9 @@
-﻿
+
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.14.37614.0 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp1", "ConsoleApp1.csproj", "{5B44AC34-B79C-40A1-8229-DB3C1D79B872}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "World Disaster", "World Disaster.csproj", "{5B44AC34-B79C-40A1-8229-DB3C1D79B872}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

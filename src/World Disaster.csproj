@@ -1,4 +1,4 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
@@ -15,6 +15,14 @@
     <PackageReference Include="Vortice.WinForms" Version="3.8.3" />
     <PackageReference Include="Vortice.XAudio2" Version="3.8.3" />
     <PackageReference Include="Vortice.XInput" Version="3.8.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- 상대 경로를 유지해 이미지와 효과음을 실행 폴더로 복사 -->
+    <Content Include="../resource/**/*.png;../resource/**/*.wav">
+      <Link>resource/%(RecursiveDir)%(Filename)%(Extension)</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
   </ItemGroup>
 
 </Project>
